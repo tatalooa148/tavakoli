@@ -1,0 +1,523 @@
+/* تنظیمات پایه و فونت */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #D4AF37; /* طلایی */
+    --secondary-color: #1a1a1a; /* مشکی */
+    --text-color: #333;
+    --text-light: #666;
+    --bg-light: #f8f8f8;
+    --white: #ffffff;
+    --gold-light: #E8D5A3;
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Vazir', Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+    color: var(--text-color);
+    line-height: 1.8;
+    overflow-x: hidden;
+    font-size: 20px;
+    background: var(--white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.main-content {
+    min-height: 100vh;
+}
+
+/* بخش هیرو - معرفی شخص */
+.hero-section {
+    padding: 80px 0 100px;
+    background: linear-gradient(135deg, var(--bg-light) 0%, var(--white) 100%);
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.profile-image-wrapper {
+    flex-shrink: 0;
+}
+
+.profile-image {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid var(--primary-color);
+    box-shadow: 0 10px 50px rgba(212, 175, 55, 0.3);
+    transition: var(--transition);
+}
+
+.profile-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 60px rgba(212, 175, 55, 0.4);
+}
+
+.profile-info {
+    flex: 1;
+    min-width: 300px;
+    text-align: right;
+}
+
+.profile-name {
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.profile-title {
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.profile-divider {
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(to left, var(--primary-color), var(--gold-light));
+    margin: 25px 0;
+    border-radius: 2px;
+}
+
+.profile-description {
+    font-size: 24px;
+    color: var(--text-light);
+    font-weight: 400;
+}
+
+/* عنوان بخش‌ها */
+.section-title {
+    font-size: 42px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--secondary-color);
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to left, var(--primary-color), var(--gold-light));
+    border-radius: 2px;
+}
+
+/* بخش درباره من */
+.about-section {
+    padding: 100px 0;
+    background: var(--white);
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-text {
+    font-size: 22px;
+    color: var(--text-color);
+    line-height: 2.2;
+    text-align: justify;
+}
+
+.about-text p {
+    margin-bottom: 25px;
+}
+
+.about-text p:first-child {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--secondary-color);
+    text-align: center;
+}
+
+/* بخش تحصیلات */
+.education-section {
+    padding: 100px 0;
+    background: var(--bg-light);
+}
+
+.education-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.education-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+    border-right: 5px solid var(--primary-color);
+    transition: var(--transition);
+}
+
+.education-item:hover {
+    transform: translateX(-10px);
+    box-shadow: 0 10px 40px rgba(212, 175, 55, 0.3);
+}
+
+.education-icon {
+    font-size: 60px;
+    flex-shrink: 0;
+}
+
+.education-details h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.education-details p {
+    font-size: 20px;
+    color: var(--text-light);
+    line-height: 1.9;
+}
+
+/* بخش فعالیت‌ها */
+.activities-section {
+    padding: 100px 0;
+    background: var(--white);
+}
+
+.activities-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.activity-item {
+    background: linear-gradient(135deg, var(--white) 0%, var(--bg-light) 100%);
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: var(--transition);
+    border-top: 4px solid var(--primary-color);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.activity-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 40px rgba(212, 175, 55, 0.3);
+}
+
+.activity-icon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.activity-item h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.activity-item p {
+    font-size: 19px;
+    color: var(--text-light);
+    line-height: 1.9;
+}
+
+/* بخش گالری */
+.gallery-section {
+    padding: 100px 0;
+    background: var(--bg-light);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    aspect-ratio: 4/3;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 40px rgba(212, 175, 55, 0.4);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(26, 26, 26, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-icon {
+    font-size: 40px;
+    color: var(--primary-color);
+}
+
+/* لایت باکس */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(5px);
+}
+
+.lightbox.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.lightbox-image {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 10px 60px rgba(212, 175, 55, 0.3);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    font-size: 50px;
+    color: var(--white);
+    cursor: pointer;
+    transition: var(--transition);
+    z-index: 2001;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(212, 175, 55, 0.2);
+}
+
+.lightbox-close:hover {
+    color: var(--primary-color);
+    background: rgba(212, 175, 55, 0.4);
+    transform: rotate(90deg);
+}
+
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 60px;
+    color: var(--white);
+    cursor: pointer;
+    transition: var(--transition);
+    z-index: 2001;
+    padding: 20px;
+    border-radius: 50%;
+    background: rgba(212, 175, 55, 0.2);
+}
+
+.lightbox-prev {
+    right: 30px;
+}
+
+.lightbox-next {
+    left: 30px;
+}
+
+.lightbox-prev:hover,
+.lightbox-next:hover {
+    color: var(--primary-color);
+    background: rgba(212, 175, 55, 0.4);
+    transform: translateY(-50%) scale(1.1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* فوتر */
+.footer {
+    background: var(--secondary-color);
+    color: var(--white);
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 18px;
+    color: var(--gold-light);
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .profile-image {
+        width: 280px;
+        height: 280px;
+    }
+    
+    .profile-name {
+        font-size: 38px;
+    }
+    
+    .profile-title {
+        font-size: 24px;
+    }
+    
+    .profile-description {
+        font-size: 20px;
+    }
+    
+    .section-title {
+        font-size: 32px;
+    }
+    
+    .about-text {
+        font-size: 19px;
+    }
+    
+    .about-text p:first-child {
+        font-size: 21px;
+    }
+    
+    .education-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .activities-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .lightbox-prev {
+        right: 10px;
+    }
+    
+    .lightbox-next {
+        left: 10px;
+    }
+    
+    .lightbox-close {
+        top: 15px;
+        left: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-name {
+        font-size: 32px;
+    }
+    
+    .profile-title {
+        font-size: 20px;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+    
+    .profile-image {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+/* اسکرول نرم */
+html {
+    scroll-behavior: smooth;
+}
+
+/* انتخاب متن */
+::selection {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+/* انیمیشن ورود */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
